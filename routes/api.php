@@ -19,13 +19,18 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 
 });
-Route::post('havapeyma/store',[HavapeymaController::class,'store']);
-Route::get('havapeyma/{havapeyma}/show',[HavapeymaController::class,'show']);
-Route::put('havapeyma/{havapeyma}/update',[HavapeymaController::class,'update']);
-Route::delete('havapeyma/{havapeyma}/delete',[HavapeymaController::class,'delete']);
-Route::post('pilot/store',[HavapeymaController::class,'store']);
-Route::get('pilot/{pilot}/show',[HavapeymaController::class,'show']);
-Route::put('pilot/{pilot}/update',[HavapeymaController::class,'update']);
-Route::delete('pilot/{pilot}/delete',[HavapeymaController::class,'delete']);
-Route::get('pilot/{pilot}/token',[HavapeymaController::class,'token']);
+Route::post('food/store',[\App\Http\Controllers\FoodController::class,'store']);
+Route::get('food/{food}/show',[\App\Http\Controllers\FoodController::class,'show']);
+Route::put('food/{food}/update',[\App\Http\Controllers\FoodController::class,'update']);
+Route::delete('food/{food}/delete',[\App\Http\Controllers\FoodController::class,'delete']);
+Route::post('userfood/store',[\App\Http\Controllers\UserfoodsController::class,'store']);
+Route::get('userfood/{userfood}/show',[\App\Http\Controllers\UserfoodsController::class,'show']);
+Route::put('userfood/{userfood}/update',[\App\Http\Controllers\UserfoodsController::class,'update']);
+Route::delete('userfood/{userfood}/delete',[\App\Http\Controllers\UserfoodsController::class,'delete']);
+Route::get('userfood/{userfood}/token',[\App\Http\Controllers\UserfoodsController::class,'token']);
+
+Route::post('orderfoods/store',[\App\Http\Controllers\OrderfoodsController::class,'store']);
+Route::get('orderfoods/{orderfoods}/show',[\App\Http\Controllers\OrderfoodsController::class,'show']);
+Route::put('orderfoods/{orderfoods}/update',[\App\Http\Controllers\OrderfoodsController::class,'update']);
+Route::delete('orderfoods/{orderfoods}/delete',[\App\Http\Controllers\OrderfoodsController::class,'delete']);
 

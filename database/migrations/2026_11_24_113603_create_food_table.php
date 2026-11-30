@@ -11,11 +11,11 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('havapeymas', function (Blueprint $table) {
+        Schema::create('food', function (Blueprint $table) {
+            $table->string('food');
             $table->string('name');
-            $table->string('model');
-            $table->string('company');
-            $table->enum('status',['active','inactive']);
+            $table->string('quantity');
+            $table->enum('status',['ready','unready']);
             $table->id();
             $table->timestamps();
         });
@@ -26,6 +26,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('havapeymas');
+        Schema::dropIfExists('food');
     }
 };

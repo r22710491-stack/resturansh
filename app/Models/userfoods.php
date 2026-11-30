@@ -5,9 +5,8 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class Pilot extends Model
+class userfoods extends Model
 {
     use HasFactory;
-    protected $fillable=['name','family','age','personal code'];
-
+    protected $fillable = ['name', 'family', 'phone','address','order-code'];
 }
